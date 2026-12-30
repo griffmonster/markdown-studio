@@ -150,15 +150,21 @@
 
         const BASE_TEMPLATE = `# Description
 
+![main image description](https://example.com)
+
 *Key description*
 
 Short description
+
+---
 
 # Directions
 
 Introductory Paragraph
 
 1. directions list
+
+---
 
 # Notes
 
@@ -167,6 +173,8 @@ General notes about the walk
 ## References
 
 1. [reference name](ref uri)
+
+---
 
 # Pubs
 
@@ -182,11 +190,15 @@ Website
 
 description para(s)
 
+---
+
 # Features
 
 Intro description
 
 ## Feature Name
+
+*Summary line*
 
 Description
 
@@ -194,13 +206,19 @@ Description
 
 1. [reference name](ref uri)
 
+---
+
 # Updates
 ${new Date().toISOString().split('T')[0]}
 : Initial publication
 
+---
+
 # Images
 
 ![image description](https://example.com)
+
+---
 
 # Validation
 
@@ -213,7 +231,7 @@ ${new Date().toISOString().split('T')[0]}
 `;
 
         const snippets = {
-            Description: `\n# Description\n\n*Key description*\n\nShort description\n`,
+            Description: `\n# Description\n\n![Image caption](image_uri)\n\n*Key description*\n\nShort description\n`,
             Directions: `\n# Directions\n\nIntroductory Paragraph\n\n1. directions list\n`,
             Notes: `\n# Notes\n\nGeneral notes about the walk\n\n## References\n\n1. [reference name](ref uri)\n`,
             Pubs: `\n# Pubs\n\n## Pub Name, Place name\n\n![pub image name](image uri)\n\nAddress\n: address\n\nWebsite\n: [uri](uri)\n\ndescription para(s)\n`,
@@ -221,7 +239,7 @@ ${new Date().toISOString().split('T')[0]}
             Updates: `\n# Updates\n${new Date().toISOString().split('T')[0]}\n: Initial publication\n`,
             Images: `\n# Images\n\n![Image caption](image_uri)\n`,
             Validation: `\n# Validation\n\n## ${new Date().toISOString().split('T')[0]}\n\n- **Time of Walk:** 08:00 to 11:00\n- **Validators:** Griff\n- **Weather Conditions:** Sunny day and warm\n- **Notes:** Horses on the heath\n`,
-            FeatureSub: `\n## Feature Name\n\nDescription\n\n### References\n\n1. [reference name](ref uri)\n`,
+            FeatureSub: `\n## Feature Name\n\n*Summary line*\n\nDescription\n\n### References\n\n1. [reference name](ref uri)\n`,
             PubSub: `\n## Pub Name, Place name\n\n![pub image name](image uri)\n\nAddress\n: address\n\nWebsite\n: [uri](uri)\n\ndescription para(s)\n`,
             ReferencesSub: `\n### References\n\n1. [reference name](ref uri)\n`,
             ValidationSub: `\n## ${new Date().toISOString().split('T')[0]}\n\n- **Time of Walk:** 08:00 to 11:00\n- **Validators:** Griff\n- **Weather Conditions:** Sunny day and warm\n- **Notes:** Horses on the heath\n`
